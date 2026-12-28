@@ -1,0 +1,14 @@
+{
+  "name": "countloyal",
+  "displayName": "Countloyal",
+  "version": "1.1.0",
+  "description": "Loyalty cards for local shops: design a stamp card, start a free loyalty programme, score a cafe's online presence, and get cafe marketing benchmarks and published review research.",
+  "author": {
+    "name": "Countloyal",
+    "email": "hello@countloyal.com"
+  },
+  "homepage": "https://countloyal.com/docs/mcp",
+  "keywords": ["loyalty", "stamp card", "cafe", "local business", "marketing", "mcp"],
+  "logo": "logo.png",
+  "mcpServers": "./mcp.json"
+}
