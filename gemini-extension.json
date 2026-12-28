@@ -1,0 +1,10 @@
+{
+  "name": "countloyal",
+  "version": "1.1.0",
+  "description": "Loyalty cards for local shops: stamp card design, free loyalty programmes, cafe marketing benchmarks and review research.",
+  "mcpServers": {
+    "countloyal": {
+      "httpUrl": "https://countloyal.com/mcp"
+    }
+  }
+}
